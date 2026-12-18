@@ -1,0 +1,89 @@
+DISKORA — SON KULLANICI LİSANS SÖZLEŞMESİ
+Sürüm 1.0 — 19.12.2026
+
+ÖNEMLİ: Bu yazılım disklere yazabilir, bölümleri değiştirebilir ve verileri silebilir. Diske yazan bir işlemden önce
+verilerinizin ayrı bir yerde yedeğini alın.
+
+1. Taraflar ve konu
+Bu sözleşme, Diskora yazılımının ("Yazılım") geliştiricisi ("Lisans Veren") ile Yazılımı kullanan kişi
+("Kullanıcı") arasındadır. Yazılımı indirmek, kurmak veya kullanmak bu sözleşmenin kabulü anlamına gelir.
+
+2. Ücretsiz sürüm ve Pro
+Yazılımın okuma, tarama ve önizleme özellikleri ücretsizdir. İmaj alma, bulunan dosyaları kaydetme, diske yazma ve
+kopyalama, bölüm değişiklikleri, biçimlendirme, silme ve sistem taşıma özellikleri ("Pro") geçerli bir lisans anahtarı
+gerektirir. Bir değişikliği yedeğinden geri alma ve yarım kalan bir taşımayı bitirme her zaman ücretsizdir.
+
+3. Lisansın kapsamı
+Lisans Veren, Kullanıcıya Yazılımı kişisel ya da kendi işletmesinin iç işlerinde kullanmak için münhasır olmayan,
+devredilemez ve alt lisans verilemez bir kullanım hakkı tanır. Bir Pro lisans anahtarı, satın alma sayfasında
+belirtilen sayıda bilgisayarda etkinleştirilebilir. Kullanıcı, anahtarı bir bilgisayardan kaldırıp başka bir
+bilgisayarda etkinleştirebilir.
+
+4. Yasaklar
+Kullanıcı; Yazılımı satamaz, kiralayamaz, dağıtamaz, tersine mühendislikle lisans denetimini devre dışı bırakamaz,
+lisans anahtarını başkalarıyla paylaşamaz ve Yazılımı başkalarına ücretli veri kurtarma hizmeti vermek için
+kullanamaz (bunun için ayrı bir ticari lisans gerekir). 5846 sayılı Fikir ve Sanat Eserleri Kanunu kapsamındaki tüm
+haklar, bu sözleşmeyle açıkça tanınanlar dışında Lisans Verene aittir.
+
+5. Üçüncü taraf bileşenler
+Yazılım, kendi lisanslarına tabi açık kaynak bileşenler içerir. Bu bileşenlerin listesi ve lisans metinleri
+THIRD-PARTY-NOTICES.txt dosyasındadır. Bu bileşenler için o lisansların tanıdığı haklar saklıdır.
+
+6. Veriler ve gizlilik
+Yazılım disk ve dosya bilgilerini Kullanıcının cihazında işler; Lisans Veren bu verilere erişmez ve bunları toplamaz.
+Pro etkinleştirilirken ve sonra ayda bir, internet varken, yalnız lisans anahtarı, kuruluma özgü rastgele bir kimlik ve
+uygulama sürümü, lisansın doğrulanması amacıyla lisans sağlayıcısına (Polar, Amerika Birleşik Devletleri) gönderilir;
+cevap alınamazsa doğrulama bir sonraki Pro işinde ya da uygulama açılışında yeniden denenir.
+Masaüstü uygulaması, kapatılabilen yeni sürüm denetimi için sürüm listesini okur. Kurtarılan dosyalar kişisel veri
+içerebilir; bunları 6698 sayılı Kişisel Verilerin Korunması Kanununa uygun işlemek Kullanıcının sorumluluğundadır.
+
+7. Yazılımın durumu ve veri kaybı
+Yazılım erken geliştirme aşamasındadır (0.x sürümleri). Disk işlemleri; donanım arızası, elektrik kesintisi, hatalı
+seçim veya yazılım hatası nedeniyle veri kaybına yol açabilir. Kullanıcı, diske yazan her işlemden önce hedefi doğru
+seçtiğini denetlemekten ve verilerinin yedeğini almaktan sorumludur. Arızalı bir diskten veri kurtarmanın her zaman
+mümkün olmadığını kabul eder.
+
+8. Garanti ve sorumluluk
+Yazılım "olduğu gibi" sunulur; belirli bir amaca uygunluk ve kesintisiz çalışma garantisi verilmez. Lisans Verenin
+veri kaybı dahil her türlü zarardan sorumluluğu, Kullanıcının Yazılım için ödediği bedelle sınırlıdır; ücretsiz
+sürümde sorumluluk kanunun izin verdiği ölçüde kaldırılmıştır. Bu sınırlamalar, 6098 sayılı Türk Borçlar Kanunu md. 115
+uyarınca ağır kusur ve kast hâllerinde uygulanmaz ve 6502 sayılı Tüketicinin Korunması Hakkında Kanundan doğan
+haklarını ortadan kaldırmaz.
+
+9. Sona erme
+Kullanıcı bu sözleşmeyi ihlal ederse lisans kendiliğinden sona erer. İade edilen, iptal edilen veya süresi dolan bir
+lisansla Pro özellikleri çalışmaz; ücretsiz özellikler çalışmaya devam eder.
+
+10. Uygulanacak hukuk
+Bu sözleşmeye Türk hukuku uygulanır. Tüketici sıfatını taşıyan Kullanıcının kanundan doğan yetkili mahkeme ve tüketici
+hakem heyetine başvuru hakları saklıdır. İki dil arasında fark olursa Türkçe metin esas alınır.
+
+----------------------------------------------------------------------------------------------------------------------
+
+DISKORA — END USER LICENSE AGREEMENT
+Version 1.0 — 19.12.2026
+
+IMPORTANT: This software can write to disks, change partitions and erase data. Back up your data elsewhere before any
+operation that writes to a disk.
+
+1. Reading, scanning and previewing are free. Imaging, saving found files, writing and cloning to disks, partition
+   changes, formatting, wiping and moving a system ("Pro") need a valid license key. Undoing a change from its backup
+   and finishing a stopped move are always free.
+2. You may use the Software for personal use or the internal use of your own business. A Pro key may be activated on
+   the number of computers stated on the purchase page and moved between computers. The license is non-exclusive and
+   non-transferable.
+3. You may not sell, rent or redistribute the Software, circumvent the license check, share your key, or use the
+   Software to provide paid data recovery services to others (that needs a separate commercial license).
+4. Third-party open-source components are listed with their licenses in THIRD-PARTY-NOTICES.txt; their licenses
+   apply to them.
+5. Disk and file data is processed on your device and not collected by the licensor. On activation, and monthly
+   afterwards when online, only the license key, a random install ID and the app version are sent to the license
+   provider (Polar, USA) to check the license; with no answer, the check is retried at the next Pro job or app start.
+   The app's update check can be turned off.
+6. The Software is in early development (0.x). Disk operations can lose data through hardware failure, power loss,
+   a wrong selection or a software bug; you are responsible for choosing the right target and keeping backups.
+   Recovery from a failing disk is not always possible.
+7. The Software is provided "as is". Liability, including for data loss, is limited to the price you paid, except
+   where mandatory law (including consumer protection law) provides otherwise.
+8. The license ends if you breach these terms. Turkish law applies; mandatory consumer rights are unaffected. The
+   Turkish version prevails.
