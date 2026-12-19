@@ -4,7 +4,7 @@ Disk health, imaging and data recovery for **Windows and Linux**: desktop app pl
 
 This repository holds the installers and release notes only. Diskora is closed-source software under the [license](LICENSE.txt) in this repository.
 
-**[Download the latest release](https://github.com/orkunsari/diskora/releases/latest)** · **[Buy Diskora Pro: $29, one-time](https://buy.polar.sh/polar_cl_MMEuQrQ4ApLXpIvWZDDBp0LNAW8hCyiki5iah3kgFRW)**
+**[Download the latest release](https://github.com/orkunsari/diskora/releases/latest)** · **[Diskora Pro: $29, one-time](https://orkunsari.github.io/diskora/pro/)** · **[Website](https://orkunsari.github.io/diskora/)**
 
 ## Free and Pro
 
@@ -72,7 +72,7 @@ Your disks, files and recovered data never leave your computer.
 
 Diskora; Windows ve Linux için disk sağlığı, imaj alma ve veri kurtarma uygulamasıdır. Okuyan her şey (SMART, yüzey testi, tüm taramalar ve önizleme) ücretsizdir. Tek seferlik Pro lisansı; kurtarılan dosyaları kaydetmeyi, imaj almayı, kopyalamayı, bölüm işlemlerini, biçimlendirmeyi ve güvenli silmeyi açar. Bir anahtar 2 bilgisayarda çalışır.
 
-- Pro satın al: https://buy.polar.sh/polar_cl_MMEuQrQ4ApLXpIvWZDDBp0LNAW8hCyiki5iah3kgFRW (29 $, tek seferlik)
+- Pro (29 $, tek seferlik): https://orkunsari.github.io/diskora/pro/#tr · Site: https://orkunsari.github.io/diskora/tr/
 - Kurulum: Linux'ta `sudo apt install ./Diskora_<sürüm>_amd64.deb`. Windows'ta kurulum dosyası henüz imzalı değil; SmartScreen uyarısında **Ek bilgi → Yine de çalıştır**.
 - Etkinleştirme: e-postayla gelen `DSKR-...` anahtarını uygulamadaki **Pro** düğmesine yapıştırın ya da `ds license activate <ANAHTAR>` çalıştırın.
 - Gizlilik: Telemetri yok. Yalnız lisans doğrulaması (Polar, ABD) ve masaüstü uygulamasının sürüm denetimi (GitHub) ağa çıkar. Disk ve dosya verisi bilgisayarınızdan çıkmaz.

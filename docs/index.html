@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diskora: recover deleted files, image failing disks (Windows &amp; Linux)</title>
+<meta name="description" content="Find deleted files with their names and folders, preview them for free, and image failing disks safely. Windows and Linux. One-time $29 Pro, no subscription, no telemetry.">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" hreflang="tr" href="tr/">
+</head>
+<body>
+<header class="top"><div class="wrap"><strong>Diskora</strong>
+<nav><a href="#features">Features</a><a href="#free-pro">Free &amp; Pro</a><a href="#faq">FAQ</a><a href="tr/">Türkçe</a></nav></div></header>
+
+<div class="hero"><div class="wrap">
+<h1>Get deleted files back, with their names. Even from a failing disk.</h1>
+<p class="lead">Diskora finds deleted files on hard disks, SSDs, USB sticks and memory cards, shows what it can recover and lets you preview it before you pay anything. Disk health, safe imaging and recovery in one app.</p>
+<a class="btn primary" href="https://github.com/orkunsari/diskora/releases/latest">Download free</a><a class="btn ghost" href="pro/">Get Pro: $29 once</a>
+<p class="small">Windows 10/11 and Linux · No account · No subscription · No telemetry</p>
+</div></div>
+
+<div class="wrap"><img class="shot" src="img/recover-en.webp" width="1600" height="900" alt="Diskora listing deleted photos and documents with names, sizes, dates and a photo preview"></div>
+
+<section id="features"><div class="wrap">
+<h2>Why Diskora</h2>
+<div class="grid3">
+<div class="card"><h3>See before you pay</h3><p>Scanning is free and unlimited. Found files are listed with their original names, folders, dates and a recovery chance; photos and text files preview right in the app.</p></div>
+<div class="card"><h3>Safe on failing disks</h3><p>Image first, recover from the image. Imaging reads the easy parts first, leaves bad areas for last, resumes after a stop and can compress as it goes.</p></div>
+<div class="card"><h3>Many file systems</h3><p>NTFS, FAT, exFAT, ext2/3/4, Btrfs, XFS, HFS+ and APFS, plus content scan for photos (including camera RAW), video, Office, PDF and archives when names are gone.</p></div>
+<div class="card"><h3>NAS, RAID and virtual disks</h3><p>Opens mdadm RAID 0/1/4/5/6/10 and LVM (Synology SHR included) from the member disks, and VHD/VHDX, VMDK, qcow2 and VDI files.</p></div>
+<div class="card"><h3>Disk health</h3><p>SMART and NVMe health with history and warnings when a disk gets worse, plus a read-only surface test that shows slow and unreadable areas.</p></div>
+<div class="card"><h3>Partition tools with undo</h3><p>Resize, move, copy, convert MBR and GPT, format and wipe. Every partition change shows the plan first and backs up the bytes it overwrites.</p></div>
+</div>
+</div></section>
+
+<section class="alt" id="free-pro"><div class="wrap">
+<h2>Free and Pro</h2>
+<table>
+<tr><th></th><th>Free</th><th>Pro ($29, one-time)</th></tr>
+<tr><td>Disk list, SMART / NVMe health, surface test</td><td class="y">Yes</td><td class="y">Yes</td></tr>
+<tr><td>Scan for deleted files and lost partitions, preview</td><td class="y">Yes, unlimited</td><td class="y">Yes</td></tr>
+<tr><td>Save recovered files</td><td class="n">No</td><td class="y">Yes, unlimited</td></tr>
+<tr><td>Image a failing disk, clone, write an image</td><td class="n">No</td><td class="y">Yes</td></tr>
+<tr><td>Partition changes, format, secure wipe, move a system</td><td class="n">Dry run only</td><td class="y">Yes</td></tr>
+<tr><td>Undo a change from its backup, finish an interrupted move</td><td class="y">Yes</td><td class="y">Yes</td></tr>
+<tr><td>Computers</td><td>Any</td><td>2 (Windows or Linux, move any time)</td></tr>
+</table>
+<p class="small">A running job is never stopped by the license check. After activation Pro works offline.</p>
+</div></section>
+
+<section><div class="wrap">
+<h2>How it works</h2>
+<ol class="steps">
+<li><b>Download and run the free app.</b> Pick the disk, card or a disk image.</li>
+<li><b>Scan.</b> Deleted files appear with names, folders and dates. Preview them.</li>
+<li><b>Buy Pro if you see your files.</b> The key arrives by email right away; paste it into the app.</li>
+<li><b>Save them to another disk.</b> Diskora writes a report of what it saved, with checksums.</li>
+</ol>
+<img class="shot" style="margin-top:12px" src="img/pro-en.webp" width="1600" height="900" alt="Diskora Pro license dialog: scanning and preview stay free; saving needs Pro">
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2>Honest limits</h2>
+<ul>
+<li><b>SSDs:</b> after TRIM, deleted data on an SSD is usually gone for good. Scanning shows what is left.</li>
+<li><b>Clicking, dropped or wet disks:</b> power them off and go to a recovery lab. Software cannot fix hardware.</li>
+<li><b>Overwritten files</b> are marked as such; Diskora does not promise what is not there.</li>
+<li><b>Early release (0.x).</b> For important data, image the disk first and recover from the image.</li>
+</ul>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<h2>Questions</h2>
+<details><summary>Do my files go anywhere?</summary><p>No. Disks, files and recovered data stay on your computer. The only network requests are the Pro license check (Polar, USA: the key, a random install ID and the app version) and, in the desktop app, the update check on GitHub, which you can turn off.</p></details>
+<details><summary>Which systems?</summary><p>Windows 10 and 11 (installer) and Linux (Debian/Ubuntu .deb, Arch AUR package coming). The same key works on both.</p></details>
+<details><summary>Is the Windows installer signed?</summary><p>Not yet, so SmartScreen shows a warning: choose <i>More info → Run anyway</i>. Check the download against <code>SHA256SUMS</code> on the release page.</p></details>
+<details><summary>Can I move my license?</summary><p>Yes. Remove it in the app (or <code>ds license deactivate</code>) or from the Polar customer portal, then activate on the other computer.</p></details>
+<details><summary>Is there a command line?</summary><p>Yes: <code>ds</code> is installed with the app. Every command has <code>--json</code> output and <code>--dry-run</code> for changes.</p></details>
+<details><summary>Who handles payment?</summary><p>Polar (polar.sh) is the merchant of record: it takes the payment, handles tax and sends the receipt. For questions about an order, write to support.</p></details>
+</div></section>
+
+<footer><div class="wrap">
+Support: <a href="mailto:diskora.support@gmail.com">diskora.support@gmail.com</a> · <a href="https://github.com/orkunsari/diskora/blob/main/LICENSE.txt">License</a> · <a href="https://github.com/orkunsari/diskora/releases/latest">Releases</a> · <a href="tr/">Türkçe</a><br>
+This page has no cookies, analytics or third-party scripts. It is hosted on GitHub Pages; GitHub sees your IP address as with any website.
+</div></footer>
+</body>
+</html>
