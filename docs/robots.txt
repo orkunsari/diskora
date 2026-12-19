@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://orkunsari.github.io/diskora/sitemap.xml
